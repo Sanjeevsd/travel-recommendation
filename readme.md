@@ -36,5 +36,5 @@ Open `http://localhost:8000`.
 
 ## Submission URLs
 
-- GitHub repository: _added after publish_
-- GitHub Pages: _added after publish_
+- GitHub repository: https://github.com/Sanjeevsd/travel-recommendation
+- GitHub Pages: https://sanjeevsd.github.io/travel-recommendation/
