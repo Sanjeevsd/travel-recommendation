@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | VoyageLane</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./travel_recommendation.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark">VL</span>
+        VoyageLane
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about_us.html">About Us</a></li>
+          <li><a class="active" href="./contact_us.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Search beaches, temples, or countries"
+          aria-label="Search travel recommendations"
+        />
+        <button id="searchBtn" class="btn btn-search" type="button">Search</button>
+        <button id="resetBtn" class="btn btn-reset" type="button">Reset</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="page-hero">
+        <p class="eyebrow">Contact Us</p>
+        <h1>Write to the VoyageLane team.</h1>
+        <p>
+          Share a destination idea, ask about a recommendation, or request a
+          custom shortlist. We read every message sent through this form.
+        </p>
+      </section>
+
+      <section class="contact-layout">
+        <form id="contactForm" class="contact-form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send email</button>
+          <p class="form-note">Your note is sent to the VoyageLane inbox.</p>
+        </form>
+
+        <aside class="contact-aside">
+          <h2 class="section-title">How we can help</h2>
+          <ul>
+            <li>Beach, temple, and country recommendations</li>
+            <li>Photo credits and destination details</li>
+            <li>Partnerships with local guides</li>
+          </ul>
+        </aside>
+      </section>
+
+      <aside id="resultsPanel" class="results-panel hidden" style="margin-top: 2rem">
+        <h2 id="resultsTitle">Search results</h2>
+        <p id="emptyState" class="empty-state hidden"></p>
+        <div id="resultsGrid" class="results-grid"></div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>VoyageLane Travel Recommendations</p>
+      <p>Contact us by email form for travel advice.</p>
+    </footer>
+
+    <script src="./travel_recommendation.js"></script>
+  </body>
+</html>

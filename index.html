@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoyageLane | Travel Recommendations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./travel_recommendation.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark">VL</span>
+        VoyageLane
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a class="active" href="./index.html">Home</a></li>
+          <li><a href="./about_us.html">About Us</a></li>
+          <li><a href="./contact_us.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Search beaches, temples, or countries"
+          aria-label="Search travel recommendations"
+        />
+        <button id="searchBtn" class="btn btn-search" type="button">Search</button>
+        <button id="resetBtn" class="btn btn-reset" type="button">Reset</button>
+      </div>
+    </header>
+
+    <main class="hero">
+      <section class="hero-copy">
+        <p class="eyebrow">Home</p>
+        <h1>Find the journey that fits the way you travel.</h1>
+        <p class="intro">
+          Welcome to VoyageLane, a travel recommendation site that helps you
+          discover beaches, temples, and countries worth visiting. Search a
+          keyword, compare destinations, and start planning a trip that feels
+          personal instead of generic.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resultsPanel">Explore recommendations</a>
+          <a class="ghost-link" href="./about_us.html">Meet the team</a>
+        </div>
+      </section>
+
+      <aside id="resultsPanel" class="results-panel hidden">
+        <h2 id="resultsTitle">Search results</h2>
+        <p id="emptyState" class="empty-state hidden"></p>
+        <div id="resultsGrid" class="results-grid"></div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>VoyageLane Travel Recommendations</p>
+      <p>Search beach, temple, or country to see curated destinations.</p>
+    </footer>
+
+    <script src="./travel_recommendation.js"></script>
+  </body>
+</html>
